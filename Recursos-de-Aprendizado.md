@@ -23,7 +23,7 @@ Plataformas como [Udemy](https://www.udemy.com/), [Coursera](https://www.courser
 
 ### Tutoriais e Blogs
 
-A comunidade Swift é ativa e muitos desenvolvedores compartilham seu conhecimento através de blogs e tutoriais. Sites como [Ray Wenderlich](https://www.raywenderlich.com/) e [Hacking with Swift](https://www.hackingwithswift.com/) são ótimos pontos de partida.
+A comunidade Swift é ativa e muitos desenvolvedores compartilham seu conhecimento através de blogs e tutoriais. Sites como [Ray Wenderlich](https://www.kodeco.com/) e [Hacking with Swift](https://www.hackingwithswift.com/) são ótimos pontos de partida.
 
 - **Vantagens**: Atualizações frequentes, soluções para problemas comuns, dicas e truques.
 - **Ideal para**: Aprendizado rápido, manter-se atualizado com as últimas tendências.
